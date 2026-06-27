@@ -8,7 +8,7 @@ Currently, I am planning to dive into android app development to further diversi
 
 After university, I hope to be working in either Software Development or Cybersecurity.
 
-If you are looking to contact, I'm open to connecting on Linkedin!
+If you are looking to contact, I'm open to connecting on LinkedIn!
 <!--
 **SupritBhatti/SupritBhatti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
