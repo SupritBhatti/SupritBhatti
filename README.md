@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+My name is Suprit Bhatti. I am a first year Computer Science student at Aston University.
+
+Previously, I have worked on projects involving different technologies such as Python, HTML, and PHP. My favourite project that I have completed is Treasure Chase, a game programmed using the Python and the Pygame library.
+
+Currently, I am planning to dive into android app development to further diversify my skills.
+
+After university, I hope to be working in either Software Development or Cybersecurity.
+
+If you are looking to contact, I'm open to connecting on Linkedin!
 <!--
 **SupritBhatti/SupritBhatti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
