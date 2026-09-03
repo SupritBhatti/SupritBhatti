@@ -1,10 +1,10 @@
 ## Hi there 👋
 
-My name is Suprit Bhatti. I am a first year Computer Science student at Aston University.
+My name is Suprit Bhatti. I am a second year Computer Science student at Aston University.
 
 Previously, I have worked on projects involving different technologies such as Python, HTML, and PHP. My favourite project that I have completed is Treasure Chase, a game programmed using the Python and the Pygame library.
 
-Currently, I am planning to dive into android app development to further diversify my skills.
+Currently, I am searching for placement opportunities, working on personal projects, and getting ready to undertake my 2nd year of university.
 
 After university, I hope to be working in either Software Development or Cybersecurity.
 
